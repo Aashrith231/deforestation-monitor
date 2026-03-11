@@ -81,13 +81,3 @@ The web app opens at **http://localhost:8501**.
 - **Streamlit** – interactive web UI
 - **Plotly** – data visualisation
 
----
-
-## Team
-
-| Name | Roll No. | Role | Email |
-|------|----------|------|-------|
-| Thakur Prachi Singh Chowhan | 24VE1A6654 | Lead | thakurprachi0102@gmail.com |
-| Gundagani Shiva Sai Ram | 24VE1A6620 | Member | gundaganishivasairam09@gmail.com |
-| Jinikuntla Nandini Goud | 24VE1A6625 | Member | jinikuntlanandini@gmail.com |
-| Yata Samith Jayanth | 24VE1A6663 | Member | samithjayanth2006@gmail.com |
