@@ -1,4 +1,4 @@
-"""Generate synthetic satellite-like sample images for demo purposes."""
+"""i made this for generating sample images..."""
 
 import cv2
 import numpy as np
